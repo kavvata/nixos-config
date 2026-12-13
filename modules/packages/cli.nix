@@ -51,4 +51,5 @@ pkgs: with pkgs; [
   gnupg
   bitwarden-cli
   gocryptfs
+  just
 ]
